@@ -12,6 +12,10 @@
 
 Erez Gugig, Hariom Sharma, Rony Azouz. "Gradient of tactile properties in the rat whisker pad". *PLoS Biology* 18(10): e3000699 (2020). DOI: [10.1371/journal.pbio.3000699](https://doi.org/10.1371/journal.pbio.3000699). Europe PMC: [PMC7608947](https://europepmc.org/article/PMC/PMC7608947).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 S1 Data ("Data from all main and supporting figures", `pbio.3000699.s005.xlsx`) has one sheet per figure. This repository covers `fig. 6` (firing-rate ratios), `fig. 7` (firing rates, slopes, AUCs) and `fig. s4` (the same with the wheel closer to the pad); `s1_data_fig6_fig7_figs4.csv` transcribes every non-empty cell of the three sheets.
@@ -277,7 +281,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (funding statement). "This work was supported by a grant from the Israel Science Foundation 950/17 to RA (https://www.isf.org.il/). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
